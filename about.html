@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>About Us | Kaydiem Script Lab</title>
+    <meta name="description" content="History"><meta name="keywords" content="">
+    <link rel="canonical" href="https://www.kaydiemscriptlab.com/">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Work+Sans:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+    :root { --p: #c03dda; --s: #b1a8f3; --radius: 4px; }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; width: 100%; overflow-x: hidden; scroll-behavior: smooth; }
+    body { font-family: 'Work Sans', sans-serif; color: #0f172a; line-height: 1.7; background: #fff; }
+    h1, h2, h3 { font-family: 'Playfair Display', sans-serif; font-weight: 900; letter-spacing: -0.02em; text-transform: uppercase; line-height: 1.1; overflow-wrap: break-word; }
+    
+    .hero-title { font-size: clamp(1.8rem, 8vw, 100px); text-shadow: 0 4px 20px rgba(0,0,0,0.4); line-height: 0.95; }
+    .section-title { font-size: clamp(1.8rem, 6vw, 75px); color: var(--p); }
+    
+    .btn-p { background: var(--p); color: white !important; padding: 0.9rem 2.2rem; border-radius: var(--radius); font-weight: 900; transition: all 0.4s; display: inline-block; text-align: center; border:none; text-decoration:none; text-transform: uppercase; font-size: 11px; }
+    .btn-accent { background: var(--s); color: white !important; padding: 1.1rem 2.8rem; border-radius: var(--radius); font-weight: 900; transition: all 0.4s; display: inline-block; text-align: center; border:none; box-shadow: 0 10px 20px -5px var(--s); text-decoration:none; cursor: pointer; }
+    .btn-accent:hover { transform: translateY(-3px); filter: brightness(1.1); box-shadow: 0 20px 40px -5px var(--s); }
+    
+    .glass-nav { background: rgba(255, 255, 255, 0.98); backdrop-filter: blur(15px); border-bottom: 1px solid rgba(0,0,0,0.05); width: 100%; z-index: 9999; position: fixed; top: 0; left: 0; }
+    .hero-mask { background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.5)), url('https://lh3.googleusercontent.com/p/AF1QipMzlKE4VH8xVvQuAnzJ8iIGYq_hY7NVoENJeFI4=w408-h272-k-no'); background-size: cover; background-position: center; min-height: 92vh; display: flex; align-items: center; justify-content: center; width: 100%; margin: 0; padding: 140px 20px 60px 20px; }
+    
+    .product-card { background: white; border-radius: var(--radius); padding: 2rem; border: 1px solid #f1f5f9; box-shadow: 0 20px 25px -5px rgba(0,0,0,0.05); transition: 0.3s; cursor: pointer; height: 100%; }
+    #modal { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.9); z-index: 100000; padding: 1rem; align-items: center; justify-content: center; overflow-y: auto; }
+    .modal-content { background: white; max-width: 1000px; width: 100%; border-radius: var(--radius); overflow: hidden; position: relative; }
+
+    .wa-float { position: fixed; bottom: 30px; right: 30px; background: #25d366; color: white; width: 65px; height: 65px; border-radius: 50px; display: flex; align-items: center; justify-content: center; z-index: 99999; box-shadow: 0 10px 25px rgba(37,211,102,0.4); transition: 0.3s; }
+    .legal-text { white-space: pre-wrap; word-wrap: break-word; font-size: 1.15rem; color: #334155; line-height: 1.8; padding: 20px 0; }
+    .legal-bold-title { font-weight: 900; font-size: clamp(2.5rem, 6vw, 5rem); color: var(--p); margin-bottom: 2rem; text-transform: uppercase; }
+    </style>
+    <script type="application/ld+json">
+    { "@context": "https://schema.org", "@type": "LocalBusiness", "name": "Kaydiem Script Lab", "address": { "@type": "PostalAddress", "streetAddress": "Kanishka’s House, Garia Station Rd, near Saha Kalibari, Boalia, Garia, Kolkata, Rajpur Sonarpur, West Bengal 700084, India" }, "telephone": "+966 572562151", "areaServed": ["Vasant Kunj", "South Delhi", "Riyadh"] }
+    </script>
+</head>
+<body class="bg-white flex flex-col min-h-screen text-slate-900">
+    <nav class="glass-nav p-4 md:p-6 shadow-sm">
+        <div class="max-w-[1440px] mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+            <a href="index.html" class="no-underline"><img src="https://lh3.googleusercontent.com/p/AF1QipMzlKE4VH8xVvQuAnzJ8iIGYq_hY7NVoENJeFI4=w408-h272-k-no" alt="Kaydiem Script Lab" class="h-10 md:h-14 w-auto object-contain"></a>
+            <div class="flex items-center space-x-6 md:space-x-12 text-[10px] md:text-xs font-black uppercase tracking-widest text-slate-600">
+                <a href="index.html" class="hover:text-blue-600 no-underline">Home</a> <a href="about.html" class="hover:text-blue-600 no-underline">About</a> <a href="contact.html" class="hover:text-blue-600 no-underline">Contact</a>
+                <a href="tel:+966 572562151" class="btn-accent" style="padding: 0.5rem 1.5rem; font-size: 10px;">CALL NOW</a>
+            </div>
+        </div>
+    </nav>
+    <main class="flex-grow pt-24 md:pt-0"><section class='max-w-7xl mx-auto py-32 px-6'><h1 class='legal-bold-title uppercase tracking-tighter text-brand' style='color:var(--p)'>Our Heritage</h1><div class='text-xl md:text-2xl leading-relaxed text-slate-700 legal-text'>`Kaydiem Script Lab is not a traditional creative agency; we are a high-velocity technical laboratory. Founded by Kiran Deb Mondal, a Mechanical Engineer and Python Developer, our lab applies industrial-grade precision to the world of search engine visibility. In an era where Google’s AI Search (SGE) has made standard websites obsolete, we provide the technical infrastructure businesses need to remain visible and verified.
+
+Based in Kolkata with a strategic technical hub in Riyadh, we specialize in the "Digital Rescue" of industrial and professional firms. We recognized a massive gap in the market: 96% of local businesses are technically invisible to AI because they lack a Verified Technical Identity Layer. Our proprietary Titan Supreme Engine was built to bridge this gap, generating 100% compliant, lightning-fast assets that satisfy every hidden rule of the 2026 Google algorithm. At Kaydiem, we believe in technical sovereignty—helping you stop paying "Digital Rent" and start owning your market dominance.`</div><img src='https://lh3.googleusercontent.com/p/AF1QipMzlKE4VH8xVvQuAnzJ8iIGYq_hY7NVoENJeFI4=w408-h272-k-no' class='mt-20 w-full h-[600px] object-cover shadow-2xl' style='border-radius: var(--radius)'></section></main>
+    <div id="modal" onclick="if(event.target == this) closeModal()">
+        <div class="modal-content shadow-2xl animate-in zoom-in duration-300">
+            <div class="grid md:grid-cols-2">
+                <div class="p-6 bg-slate-50"><img id="m-img-1" class="w-full h-80 object-cover rounded-[2.5rem] shadow-xl"></div>
+                <div class="p-12 flex flex-col justify-center text-left">
+                    <h2 id="m-title" class="text-4xl font-black mb-4 uppercase text-p" style="color:var(--p)"></h2>
+                    <p id="m-price" class="text-3xl font-black mb-8 text-s" style="color:var(--s)"></p>
+                    <p id="m-desc" class="text-slate-600 mb-10 leading-relaxed text-lg"></p>
+                    <a id="m-wa" href="#" target="_blank" class="btn-accent w-full uppercase tracking-widest shadow-2xl">Confirm Booking</a>
+                    <button onclick="closeModal()" class="text-xs font-black uppercase mt-8 underline no-underline opacity-30">Close Details</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <a href="https://wa.me/966572562151?text=Hello%20Kaydiem%20Script%20Lab" class="wa-float" target="_blank"><svg style="width:38px;height:38px" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91c0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2m.01 1.67c2.2 0 4.26.86 5.82 2.42a8.225 8.225 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23c-1.48 0-2.93-.39-4.19-1.15l-.3-.17l-3.12.82l.83-3.04l-.2-.32a8.188 8.188 0 0 1-1.26-4.38c.01-4.54 3.7-8.24 8.25-8.24m-3.53 3.16c-.13 0-.35.05-.54.26c-.19.2-.72.7-.72 1.72s.73 2.01.83 2.14c.1.13 1.44 2.19 3.48 3.07c.49.21.87.33 1.16.43c.49.16.94.13 1.29.08c.4-.06 1.21-.5 1.38-.98c.17-.48.17-.89.12-.98c-.05-.09-.18-.13-.37-.23c-.19-.1-.1.13-.1.13s-1.13-.56-1.32-.66c-.19-.1-.32-.15-.45.05c-.13.2-.51.65-.62.78c-.11.13-.23.15-.42.05c-.19-.1-.8-.3-1.53-.94c-.57-.5-1.02-1.12-1.21-1.45c-.11-.19-.01-.29.09-.38c.09-.08.19-.23.29-.34c.1-.11.13-.19.19-.32c.06-.13.03-.24-.01-.34c-.05-.1-.45-1.08-.62-1.48c-.16-.4-.36-.34-.51-.35c-.11-.01-.25-.01-.4-.01Z"/></svg></a>
+    <footer class="bg-slate-950 text-slate-400 py-24 px-10 border-t border-slate-900">
+        <div class="max-w-[1440px] mx-auto grid md:grid-cols-4 gap-16 text-left">
+            <div class="col-span-2">
+                <h4 class="text-white text-3xl font-black mb-8 uppercase tracking-tighter uppercase">Kaydiem Script Lab</h4>
+                <p class="text-sm leading-relaxed mb-10 max-w-md opacity-80">Kanishka’s House, Garia Station Rd, near Saha Kalibari, Boalia, Garia, Kolkata, Rajpur Sonarpur, West Bengal 700084, India</p>
+                <div class="bg-slate-900/50 p-6 border border-slate-800 rounded-3xl">
+                    <h5 class="text-white text-[10px] font-black uppercase tracking-widest mb-4 opacity-50">Verified Service Coverage</h5>
+                    <div class="flex flex-wrap gap-2"><span class="bg-slate-800 text-[10px] px-3 py-1 rounded-full uppercase font-bold text-white tracking-widest border border-slate-700">Vasant Kunj</span><span class="bg-slate-800 text-[10px] px-3 py-1 rounded-full uppercase font-bold text-white tracking-widest border border-slate-700">South Delhi</span><span class="bg-slate-800 text-[10px] px-3 py-1 rounded-full uppercase font-bold text-white tracking-widest border border-slate-700">Riyadh</span></div>
+                </div>
+                <p class="text-[10px] mt-10 opacity-30 uppercase font-black tracking-widest italic tracking-widest underline decoration-white underline-offset-8 decoration-2 text-white text-decoration-none">Architected By Kaydiem Script Lab</p>
+            </div>
+            <div><h4 class="text-white font-bold mb-8 uppercase text-xs tracking-widest">Policy Hub</h4><ul class="space-y-4 text-sm font-bold uppercase list-none p-0"><li><a href="privacy.html" class="hover:text-white transition no-underline">Privacy</a></li><li><a href="terms.html" class="hover:text-white transition no-underline">Terms</a></li></ul></div>
+            <div><h4 class="text-white font-bold mb-8 uppercase text-xs text-brand tracking-widest" style="color:var(--s)">Direct Connect</h4><p class="text-lg font-bold text-white leading-loose underline decoration-blue-600 decoration-4 underline-offset-8 uppercase tracking-widest">Technical Support</p><p class="text-xl mt-4" style="white-space:nowrap; color:white; font-weight:900;">+966 572562151</p><p class="text-xs mt-2">info@kaydiemscriptlab.com</p></div>
+        </div>
+    </footer>
+    
+</body></html>
